@@ -14,6 +14,9 @@ class ToDoController extends Controller{
         return view("todos.index", compact("user"));
     }
     public function show(ToDo $todo){
+        if ($todo->user_id != Auth::id()) {
+            return redirect("/todos");
+        }
         return view("todos.show",compact("todo"));
     }
     public function create(ToDo $todo){
