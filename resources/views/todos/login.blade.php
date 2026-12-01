@@ -1,8 +1,8 @@
 <form method="POST">
 @csrf
-Email: <br>
+E-mail: <br>
 <input name="email" type="email" value={{old("email")}}><br>
-Parole: <br>
+Password: <br>
 <input name="password" type="password"><br>
 @if ($errors->any())
         <ul>

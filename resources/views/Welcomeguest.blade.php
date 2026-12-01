@@ -14,13 +14,14 @@
         <a href="/register">Register</a>
         </div>
     @endguest
-Mūsdienu straujajā dzīves ritmā efektīva laika plānošana un uzdevumu pārvaldība ir kļuvusi par būtisku ikdienas sastāvdaļu. Darāmo darbu saraksta vietne piedāvā strukturētu pieeju, kas palīdz lietotājiem organizēt savus pienākumus un sasniegt mērķus.
-
-Kāpēc darāmo darbu saraksts ir nepieciešams ikvienam?
-1. Uzdevumu organizēšana un prioritizēšana: Saraksts ļauj skaidri saskatīt visus veicamos uzdevumus, palīdzot noteikt to svarīgumu un steidzamību. Tas novērš haosu un palīdz koncentrēties uz būtiskāko.
-2. Stresa samazināšana: Pierakstot uzdevumus, mēs atbrīvojam prātu no nepieciešamības tos atcerēties, tādējādi mazinot trauksmi un pārslodzi.
-3. Produktivitātes paaugstināšana: Sistemātiska uzdevumu izpilde un to atzīmēšana kā paveikti sniedz gandarījumu un motivē turpināt darbu, palielinot efektivitāti.
-4. Laika pārvaldība: Plānojot dienu ar darāmo darbu sarakstu, ir vieglāk sadalīt laiku starp dažādiem uzdevumiem, nodrošinot, ka nekas netiek aizmirsts un visi termiņi tiek ievēroti.
-5. Līdzsvars starp darbu un privāto dzīvi: Saraksts palīdz nodalīt profesionālos pienākumus no personīgajiem, veicinot veselīgu darba un dzīves balansu.
+Mūsdienu dinamiskajā dzīves tempā prasme prātīgi plānot laiku un pārvaldīt uzdevumus ir kļuvusi par svarīgu ikdienas daļu. <br> Darāmo darbu saraksta vietne piedāvā pārskatāmu pieeju, kas palīdz cilvēkiem sakārtot savus pienākumus un tuvināties mērķiem.
+<br>
+Kāpēc darāmo darbu saraksts noder ikvienam?
+<br>
+<br>1. Uzdevumu sakārtošana un prioritāšu noteikšana: Saraksts ļauj uzreiz redzēt visu, kas jāpaveic, un novērtēt katra uzdevuma svarīgumu un steidzamību. Tā vietā, lai valdītu juceklis, var pievērsties galvenajam.
+<br>2. Mazāk stresa: Kad uzdevumi ir pierakstīti, prātam vairs nav tie visi jātur galvā, tāpēc mazinās raizes un pārslodzes sajūta.
+<br>3. Augstāka produktivitāte: Kārtīga uzdevumu izpilde un to atzīmēšana kā pabeigtiem dod gandarījumu un mudina turpināt, tādējādi paaugstinot darba efektivitāti.
+<br>4. Prasmīga laika pārvaldība: Ja diena ir saplānota ar darāmo darbu sarakstu, laiku ir vieglāk sadalīt starp dažādiem uzdevumiem, lai nekas netiktu aizmirsts un termiņi tiktu ievēroti.
+<br>5. Līdzsvars starp darbu un privāto dzīvi: Saraksts palīdz atdalīt darba pienākumus no personīgajām lietām, veicinot veselīgu darba un atpūtas līdzsvaru.
 </body>
 </html>
